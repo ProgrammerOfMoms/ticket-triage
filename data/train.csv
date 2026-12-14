@@ -1,0 +1,37 @@
+label,text
+access,I forgot my password and need to reset it
+access,My login code never arrived
+access,I am locked out of my account
+access,Two factor authentication fails every time
+access,The reset link has expired
+access,How can I sign in on a new phone
+access,Login fails after changing my password
+access,My account says access denied
+access,Please unlock my user profile
+access,The verification code is invalid
+access,Can I change my sign in email
+access,My password does not work
+billing,I was charged twice for this month
+billing,How do I get a refund
+billing,Can you send a copy of the invoice
+billing,My payment failed at checkout
+billing,Where can I update my credit card
+billing,Please cancel my subscription
+billing,There is an extra charge on the bill
+billing,The price on my invoice is wrong
+billing,When will the refund arrive
+billing,My card was declined
+billing,I need a receipt for my payment
+billing,How much does the annual plan cost
+technical,The app crashes when I open settings
+technical,The website shows a blank screen
+technical,File upload fails with an error
+technical,My data will not sync between devices
+technical,The dashboard is very slow
+technical,The app freezes on startup
+technical,Download button is not working
+technical,The export returns an empty file
+technical,Images are not loading in the browser
+technical,My screen goes blank after the update
+technical,The page takes too long to load
+technical,Sync stopped working after the update
